@@ -1,0 +1,47 @@
+
+# LeetCode DSA Solutions
+
+Welcome to my **Data Structures and Algorithms (DSA)** repository!
+
+This repository is a collection of my LeetCode problem solutions as I work towards strengthening my problem-solving skills, improving logical thinking, and preparing for technical interviews.
+
+## About This Repository
+
+- Contains solutions to LeetCode problems that I solve regularly.
+- Problems and their solutions are automatically synced to this repository through my LeetCode-GitHub integration.
+- Serves as a record of my learning journey and problem-solving progress.
+- Allows me to revisit previously solved problems and improve my understanding of different concepts.
+
+## Topics Covered
+
+As I continue learning and practising, this repository will cover various DSA concepts, including:
+
+- Arrays and Strings
+- Searching and Sorting
+- Hashing
+- Two Pointers
+- Sliding Window
+- Linked Lists
+- Stacks and Queues
+- Recursion and Backtracking
+- Trees and Binary Trees
+- Binary Search Trees
+- Heaps and Priority Queues
+- Graphs
+- Dynamic Programming
+- Greedy Algorithms
+- Bit Manipulation
+
+## Programming Language
+
+- **C++**
+
+## My Goal
+
+My goal is to maintain consistency in problem-solving, build a strong foundation in Data Structures and Algorithms, and gradually progress from fundamental problems to more challenging algorithmic problems.
+
+This repository represents my continuous learning journey, with each solution contributing towards becoming a better problem solver.
+
+---
+
+**Consistency over perfection. One problem at a time!**
