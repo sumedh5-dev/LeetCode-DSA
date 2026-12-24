@@ -45,3 +45,15 @@ This repository represents my continuous learning journey, with each solution co
 ---
 
 **Consistency over perfection. One problem at a time!**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0118-pascals-triangle) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0118-pascals-triangle) |
+<!---LeetCode Topics End-->
