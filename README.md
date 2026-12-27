@@ -51,6 +51,7 @@ This repository represents my continuous learning journey, with each solution co
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0118-pascals-triangle](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 ## Dynamic Programming
 |  |
@@ -59,6 +60,7 @@ This repository represents my continuous learning journey, with each solution co
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0242-valid-anagram) |
 ## String
 |  |
