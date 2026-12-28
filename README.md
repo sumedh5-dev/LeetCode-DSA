@@ -53,6 +53,7 @@ This repository represents my continuous learning journey, with each solution co
 | ------- |
 | [0001-two-sum](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0118-pascals-triangle](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0118-pascals-triangle) |
+| [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,6 +62,7 @@ This repository represents my continuous learning journey, with each solution co
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -70,9 +72,18 @@ This repository represents my continuous learning journey, with each solution co
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0125-valid-palindrome) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
