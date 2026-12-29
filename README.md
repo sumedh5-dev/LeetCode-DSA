@@ -52,6 +52,7 @@ This repository represents my continuous learning journey, with each solution co
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0118-pascals-triangle](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 | [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
@@ -77,6 +78,7 @@ This repository represents my continuous learning journey, with each solution co
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 ## Counting
 |  |
@@ -86,4 +88,8 @@ This repository represents my continuous learning journey, with each solution co
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
