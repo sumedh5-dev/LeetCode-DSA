@@ -92,4 +92,12 @@ This repository represents my continuous learning journey, with each solution co
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0011-container-with-most-water) |
+## Math
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0326-power-of-three) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
