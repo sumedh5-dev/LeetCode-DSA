@@ -53,6 +53,7 @@ This repository represents my continuous learning journey, with each solution co
 | ------- |
 | [0001-two-sum](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 | [0229-majority-element-ii](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
@@ -79,6 +80,7 @@ This repository represents my continuous learning journey, with each solution co
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sumedh5-dev/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 ## Counting
 |  |
